@@ -1,7 +1,7 @@
 {
 	"autodeskProduct": "Fusion",
 	"type": "addin",
-	"id": "56eb252c-fd65-40d2-9605-9131ac6c628a",
+	"id": "1aa0ce10-738b-48c4-bbc5-abbce9304273",
 	"author": "Frank Hommers / Initialize",
 	"description": {
 		"": "Standalone MCP server for AI control of Autodesk Fusion - no external dependencies"
