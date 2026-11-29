@@ -26,7 +26,26 @@ dependencies required.
 
 ## Installation
 
-### Option A: Install from release zip (recommended)
+### Option A: Install with Community Store
+
+[Community Store](https://4fusionlab.github.io/CommunityStore/) is a Fusion
+add-in that installs and updates add-ins straight from their GitHub Releases.
+It downloads the release zip and verifies it against GitHub's SHA-256 digest.
+
+1. Install Community Store by following the instructions on its
+   [website](https://4fusionlab.github.io/CommunityStore/).
+2. In Community Store, open **Marketplace → Sources** and add `frankhommers`
+   (or the URL of this repository).
+3. Find **AutodeskFusionMCP** in the Marketplace and install it.
+4. If the add-in is not running yet, press **Shift+S** in Fusion, select the
+   **Add-Ins** tab, and run **AutodeskFusionMCP**.
+5. The server listens on `http://127.0.0.1:8765/mcp`.
+
+To update, install the newer version from Community Store, or choose a version
+under **My Add-Ins → Target**. Install from Community Store requires v1.6.1 or
+later. Earlier releases lack the add-in ID it needs.
+
+### Option B: Install from release zip
 
 1. Download `AutodeskFusionMCP-v*.zip` from the
    [Releases](https://github.com/frankhommers/autodesk-fusion-mcp/releases)
@@ -40,7 +59,7 @@ dependencies required.
    **AutodeskFusionMCP**.
 5. The server listens on `http://127.0.0.1:8765/mcp`.
 
-### Option B: Clone from source
+### Option C: Clone from source
 
 1. Clone this repository into your Fusion add-ins folder:
    - **macOS:** `~/Library/Application Support/Autodesk/Autodesk Fusion 360/API/AddIns/`
@@ -242,6 +261,12 @@ Frank Hommers / [Initialize](https://initialize.nl)
 This project is licensed under the terms of the MIT license. See [LICENSE](LICENSE).
 
 ## Changelog
+
+- v 1.6.1
+  - Add a stable add-in ID to the manifest so
+    [Community Store](https://4fusionlab.github.io/CommunityStore/) can install
+    and update the add-in from GitHub Releases
+  - Document installation with Community Store
 
 - v 1.6.0
   - Track annotated geometry with Fusion attribute markers (group
